@@ -58,4 +58,25 @@ The game was later re-released on a variety of consoles, and it had several sequ
 | Bubble Bobble for Kakao | 2015 |
 | Bubble Bobble 4 Friends | 2019 |
 
+## 5. Audio and SFX
 
+This is a list of all the music and SFX in each level/action:
+
+|Name|SFX/Music|
+|---|---|
+| INTRO 1 |  |
+| INTRO 2 (SPACE) + Main Theme| [WAV link]() |
+| JUMP |  |
+| SHOOT |  |
+***
+
+| POP ENEMIES |  |
+| EAT FRUIT |  |
+| END STAGE |  |
+| DEATH SOUND |  |
+| SCORE SONG |  |
+| GAME OVER SONG |  |
+| POWER UP |  |
+| LIGHTNING BUBBLES |  |
+| BOSS HIT |  |
+| BOSS MUSIC | [WAV link]() |
