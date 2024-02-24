@@ -43,18 +43,19 @@ Bubble Bobble was created by *Fukio Mitsuji* and published by *TAITO* in 1986 as
 
 The game was later re-released on a variety of consoles, and it had several sequels:
 
-
-Bubble Bobble - 1986
-Rainbow Islands: The Story of Bubble Bobble II - 1987
-Rainbow Islands Extra Version - 1988
-Parasol Stars - 1991
-Bubble Bobble Part 2 - 1993
-Bubble Bobble II -1994
-Bubble Memories: The Story of Bubble Bobble III - 1995
-Rainbow Islands - 2000
-Rainbow Islands: Towering Adventure! - 2009
-Bubble Bobble Plus! - 2009
-Bubble Bobble for Kakao - 2015
-Bubble Bobble 4 Friends - 2019*
+|Game|Year|
+|---|---|
+| Bubble Bobble | 1986 |
+| Rainbow Islands: The Story of Bubble Bobble II | 1987 |
+| Rainbow Islands Extra Version | 1988 |
+| Parasol Stars | 1991 |
+| Bubble Bobble Part 2 | 1993 |
+| Bubble Bobble II | 1994 |
+| Bubble Memories: The Story of Bubble Bobble III | 1995 |
+| Rainbow Islands | 2000 |
+| Rainbow Islands: Towering Adventure! | 2009 |
+| Bubble Bobble Plus! | 2009 |
+| Bubble Bobble for Kakao | 2015 |
+| Bubble Bobble 4 Friends | 2019 |
 
 
