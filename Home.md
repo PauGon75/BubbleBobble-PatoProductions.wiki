@@ -30,7 +30,7 @@ The game did very well in the UK Being the best-selling game for 3 months after 
 
 On the arcades, the game had this minimum technical capability:
 
-|Tech Capabilities|
+|Type|Capabilities|
 |---|---|
 | Monitor type and capabilities | Type: Raster / Capabilities: Color |
 | Resolution | 256 x 224 at 60Hz (60fps) |
