@@ -65,11 +65,9 @@ This is a list of all the music and SFX in each level/action:
 |Name|SFX/Music|
 |---|---|
 | INTRO 1 |  |
-| INTRO 2 (SPACE) + Main Theme| [WAV link]() |
+| INTRO 2 (SPACE) + Main Theme| [WAV link] |
 | JUMP |  |
 | SHOOT |  |
-***
-
 | POP ENEMIES |  |
 | EAT FRUIT |  |
 | END STAGE |  |
@@ -79,4 +77,4 @@ This is a list of all the music and SFX in each level/action:
 | POWER UP |  |
 | LIGHTNING BUBBLES |  |
 | BOSS HIT |  |
-| BOSS MUSIC | [WAV link]() |
+| BOSS MUSIC | [WAV link] |
