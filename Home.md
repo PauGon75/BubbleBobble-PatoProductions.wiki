@@ -1,4 +1,6 @@
 ![Buuble Booble title](https://static.wikia.nocookie.net/fictionalcrossover/images/0/07/Bubble_bobble_logo.png/revision/latest?cb=20190108064355)
+---
+
 ### BUBBLE BOBBLE GAME ANALYSIS
 
 ---
@@ -28,8 +30,9 @@ The game did very well in the UK Being the best-selling game for 3 months after 
 
 On the arcades, the game had this minimum technical capability:
 
-| Monitor type and capabilities | Type: Raster / Capabilities: Color |
+|Tech Capabilities|
 |---|---|
+| Monitor type and capabilities | Type: Raster / Capabilities: Color |
 | Resolution | 256 x 224 at 60Hz (60fps) |
 | DSound Capabilities  | Mono or Stereo |
 | CPU | 1x Zilog Z80 (3MHz) / 2x Zilog Z80 (6MHz) |
