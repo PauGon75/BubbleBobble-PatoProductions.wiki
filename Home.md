@@ -6,7 +6,11 @@
 
 **Grup Members:**
 Pau González Cayuela - [GitHub Profile](https://github.com/paolo2kk)
+
+
 Bruno Rafael Gomez - [GitHub Profile](https://github.com/brunogo25)
+
+
 Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 **Repository:**
@@ -25,6 +29,7 @@ The game did very well in the UK Being the best-selling game for 3 months after 
 On the arcades, the game had this minimum technical capability:
 
 | Monitor type and capabilities | Type: Raster / Capabilities: Color |
+|---|---|
 | Resolution | 256 x 224 at 60Hz (60fps) |
 | DSound Capabilities  | Mono or Stereo |
 | CPU | 1x Zilog Z80 (3MHz) / 2x Zilog Z80 (6MHz) |
@@ -36,11 +41,9 @@ Bubble Bobble was created by *Fukio Mitsuji* and published by *TAITO* in 1986 as
 The game was later re-released on a variety of consoles, and it had several sequels:
 
 
-*Bubble Bobble - 1986
+Bubble Bobble - 1986
 Rainbow Islands: The Story of Bubble Bobble II - 1987
 Rainbow Islands Extra Version - 1988
-
-
 Parasol Stars - 1991
 Bubble Bobble Part 2 - 1993
 Bubble Bobble II -1994
