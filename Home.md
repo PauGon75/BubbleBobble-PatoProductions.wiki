@@ -1,7 +1,7 @@
 ![Buuble Booble title](https://static.wikia.nocookie.net/fictionalcrossover/images/0/07/Bubble_bobble_logo.png/revision/latest?cb=20190108064355)
 ---
 
-#### BUBBLE BOBBLE GAME ANALYSIS
+### BUBBLE BOBBLE GAME ANALYSIS
 
 ---
 ---
