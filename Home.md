@@ -1,4 +1,4 @@
-![Buuble Booble title](https://static.wikia.nocookie.net/fictionalcrossover/images/0/07/Bubble_bobble_logo.png/revision/latest?cb=20190108064355)
+![Buuble Booble title](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/11a10a01-ac23-4fea-ad5a-b51f53084159/d65i1bv-10f6c445-ba11-42cc-a796-c87f869a1ef8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExYTEwYTAxLWFjMjMtNGZlYS1hZDVhLWI1MWY1MzA4NDE1OVwvZDY1aTFidi0xMGY2YzQ0NS1iYTExLTQyY2MtYTc5Ni1jODdmODY5YTFlZjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.LeRT1V-u7ZKxnZEkR5wPDEKRfcuVtWIlYqFh-qxbtHA)
 ---
 
 # BUBBLE BOBBLE GAME ANALYSIS
