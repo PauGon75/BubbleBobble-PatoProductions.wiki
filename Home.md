@@ -20,7 +20,8 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 ---
 
-## 1. Brief game description
+##
+## Brief game description
 Bubble Bobble is an arcade game by *Fukio Mitsuji*, *TAITO*, from the year 1986, where two brontosaurus brothers fight through 100 levels to save their respective girlfriends. It's a family-friendly cooperative game in which to progress the players have to defeat all the enemies in the level with bubbles.
 
 ## Index
