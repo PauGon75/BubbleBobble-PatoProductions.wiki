@@ -1,5 +1,5 @@
 ---
-# Genre Analysis ![Bubble Bobble Gameplay](https://www.retrogames.cz/games/216/NES_02.png)
+# Genre Analysis ![Bubble Bobble Gameplay](https://www.racketboy.com/images/tr-bubble-bubble-screens.gif)
 Bubble Bobble is a platformer similar to games like *Don Doku Don*, *Fairyland Story*, or the original *Mario Bros*, where the player/s is/are looked in a room, seen from the front,  full of enemies that they have to defeat. 
 
 The game did very well in the UK Being the best-selling game for 3 months after it came out, and in Japan where it became the 5th best-selling game in Japan the year 1987. It received a lot of good reviews from *Computer and Video Games* and *Crash*. The game provided a fun challenge while at the same time being addictive. A lot of sources like *GameMater*, *Game Informer*, *Stuff*, and *GamesMT* put the game in the top 100 games of all time.
