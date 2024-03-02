@@ -23,7 +23,7 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 ## Brief game description
 Bubble Bobble is an arcade game by *Fukio Mitsuji*, *TAITO*, from the year 1986, where two bubbledragon brothers fight through 100 levels to save their respective girlfriends. It's a family-friendly cooperative game in which to progress the players have to defeat all the enemies in the level with bubbles. The game is really fun and its considered one of the best games of all time beacouse of a lot of reasons.
 
-![Bubble Bobble gif](https://media.tenor.com/ipxMlwtf_SIAAAAM/bubble-bobble-bubble.gif) ![Bubble Bobble gif2](https://warpdoor.com/content/images/2020/05/ezgif-3-83c95d3d11cd.gif)
+![Bubble Bobble gif](https://media.tenor.com/ipxMlwtf_SIAAAAM/bubble-bobble-bubble.gif)![Bubble Bobble gif2](https://warpdoor.com/content/images/2020/05/ezgif-3-83c95d3d11cd.gif) ![Bubble Bobble gif3] (https://24.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif)
 
 ## Index
 
