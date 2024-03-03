@@ -1,1 +1,1 @@
-WIKI MADED BY: Ton Casals Gil - Pau González cayuela - Bruno Gómez
+WIKI MADE BY: Ton Casals Gil - Pau González cayuela - Bruno Gómez
