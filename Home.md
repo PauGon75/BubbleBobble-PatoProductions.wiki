@@ -33,7 +33,7 @@ Bubble Bobble is an arcade game by *Fukio Mitsuji*, *TAITO*, from the year 1986,
 
 3. [ART](https://github.com/paolo2kk/BubbleBobble/wiki/3.-Art)
 
-4. [AUDIO AND SFX](https://github.com/paolo2kk/Project1Test/wiki/Audio-and-SFX)
+4. [AUDIO AND SFX](https://github.com/paolo2kk/BubbleBobble/wiki/4.-Audio-and-SFX)
 
 5. [USER INTERFACE](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
 
