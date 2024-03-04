@@ -6,7 +6,8 @@
 ---
 ---
 
-**Grup Members:**
+**Group Members:**
+
 Pau González Cayuela - [GitHub Profile](https://github.com/paolo2kk)
 
 
