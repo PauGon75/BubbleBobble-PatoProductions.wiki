@@ -21,15 +21,6 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 ---
 
-## Brief game description
-Bubble Bobble is an arcade game by *Fukio Mitsuji*, *TAITO*, from the year 1986, where two Bubbledragon brothers fight through 100 levels to save their respective girlfriends. It's a family-friendly cooperative game in which to progress the players have to defeat all the enemies in the level with bubbles. The game is really fun and it's considered one of the best games of all time because of a lot of reasons.
-
-In this wiki, you will find all the information and assets our team used to make a small tribute to it.
-
-
-
-![Bubble Bobble gif](https://24.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif) 
-
 ## Index
 
 1. [GENERE ANALYSIS](https://github.com/paolo2kk/BubbleBobble/wiki/1.-Genre-Analysys)
@@ -41,4 +32,13 @@ In this wiki, you will find all the information and assets our team used to make
 4. [AUDIO AND SFX](https://github.com/paolo2kk/BubbleBobble/wiki/4.-Audio-and-SFX)
 
 5. [USER INTERFACE](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
+
+## Brief game description
+Bubble Bobble is an arcade game by *Fukio Mitsuji*, *TAITO*, from the year 1986, where two Bubbledragon brothers fight through 100 levels to save their respective girlfriends. It's a family-friendly cooperative game in which to progress the players have to defeat all the enemies in the level with bubbles. The game is really fun and it's considered one of the best games of all time because of a lot of reasons.
+
+In this wiki, you will find all the information and assets our team used to make a small tribute to it.
+
+
+
+![Bubble Bobble gif](https://24.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif) 
 
