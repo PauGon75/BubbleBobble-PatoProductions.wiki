@@ -15,12 +15,11 @@ Bruno Rafael Gomez - [GitHub Profile](https://github.com/brunogo25)
 
 Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
-
-![Còpia de IMG_3599 (1)](https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed)
-
-
 **Repository:**
 [Bubble Bobble repository](https://github.com/paolo2kk/Project1Test)
+
+
+![Còpia de IMG_3599 (1)](https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed)
 
 ---
 
