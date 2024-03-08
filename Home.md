@@ -24,7 +24,7 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 ---
 
-## Index
+# Index
 
 1. [GENERE ANALYSIS](https://github.com/paolo2kk/BubbleBobble/wiki/1.-Genre-Analysys)
 
