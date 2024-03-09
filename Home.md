@@ -56,4 +56,4 @@ Bubble Bobble is a classic arcade game developed by Fukio Mitsuji and TAITO in 1
 
 **REFERENCES**
 
-Bubble Bobble fandom wiki: [Bubble Bobble Wiki](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki).
+Bubble Bobble fandom wiki: [Bubble Bobble Wiki](https://bubblebobble.fandom.com/wiki/Bubble_Bobble).
