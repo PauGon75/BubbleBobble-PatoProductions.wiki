@@ -1,4 +1,7 @@
-![Buuble Booble title](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/11a10a01-ac23-4fea-ad5a-b51f53084159/d65i1bv-10f6c445-ba11-42cc-a796-c87f869a1ef8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExYTEwYTAxLWFjMjMtNGZlYS1hZDVhLWI1MWY1MzA4NDE1OVwvZDY1aTFidi0xMGY2YzQ0NS1iYTExLTQyY2MtYTc5Ni1jODdmODY5YTFlZjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.LeRT1V-u7ZKxnZEkR5wPDEKRfcuVtWIlYqFh-qxbtHA)
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/11a10a01-ac23-4fea-ad5a-b51f53084159/d65i1bv-10f6c445-ba11-42cc-a796-c87f869a1ef8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExYTEwYTAxLWFjMjMtNGZlYS1hZDVhLWI1MWY1MzA4NDE1OVwvZDY1aTFidi0xMGY2YzQ0NS1iYTExLTQyY2MtYTc5Ni1jODdmODY5YTFlZjgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.LeRT1V-u7ZKxnZEkR5wPDEKRfcuVtWIlYqFh-qxbtHA" width=59% height=59%>
+
+<img src="https://github.com/paolo2kk/BubbleBobble/assets/121867499/fdef525b-9083-4be3-aba0-a85a63e7bcec" width=40% height=40%>
+
 ---
 
 # BUBBLE BOBBLE GAME ANALYSIS
@@ -18,8 +21,7 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 **Repository:**
 [Bubble Bobble repository](https://github.com/paolo2kk/Project1Test)
 
-
-![Còpia de IMG_3599 (1)](https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed)
+<img src="https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed" width=50% height=50%>
 
 ---
 
@@ -42,4 +44,3 @@ Bubble Bobble is a classic arcade game developed by Fukio Mitsuji and TAITO in 1
 
 
 ![Bubble Bobble gif](https://24.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif) 
-
