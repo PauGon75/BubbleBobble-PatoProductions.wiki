@@ -45,6 +45,8 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 5. [USER INTERFACE](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
 
+6. [REFERENCES](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
+
 ---
 
 ## Brief game description
@@ -52,8 +54,3 @@ Bubble Bobble is a classic arcade game developed by Fukio Mitsuji and TAITO in 1
 
 
 ![Bubble Bobble gif](https://24.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif) 
-
-
-**REFERENCES**
-
-Bubble Bobble fandom wiki: [Bubble Bobble Wiki](https://bubblebobble.fandom.com/wiki/Bubble_Bobble).
