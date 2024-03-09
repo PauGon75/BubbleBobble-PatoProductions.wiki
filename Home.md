@@ -4,7 +4,7 @@
 
 ---
 
-# BUBBLE BOBBLE GAME ANALYSIS
+# BUBBLE BOBBLE WIKI MADE BY PATO PRODUCTIONS
 
 ---
 
@@ -20,6 +20,8 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 **Repository:**
 [Bubble Bobble repository](https://github.com/paolo2kk/Project1Test)
+
+**TEAM PHOTO**
 
 <img src="https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed" width=50% height=50%>
 
