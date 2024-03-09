@@ -35,7 +35,7 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 # Index
 
-1. [GENERE ANALYSIS](https://github.com/paolo2kk/BubbleBobble/wiki/1.-Genre-Analysys)
+1. [GENERE ANALYSIS](https://github.com/paolo2kk/BubbleBobble/wiki/1.-Genre-Analysis)
 
 2. [DESIGN](https://github.com/paolo2kk/BubbleBobble/wiki/2.-Design)
 
@@ -43,9 +43,9 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 4. [AUDIO AND SFX](https://github.com/paolo2kk/BubbleBobble/wiki/4.-Audio-and-SFX)
 
-5. [USER INTERFACE](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
+5. [USER INTERFACE](https://github.com/paolo2kk/BubbleBobble/wiki/5.-UI)
 
-6. [REFERENCES](https://github.com/paolo2kk/Project1Test/wiki/gudmornin)
+6. [REFERENCES](https://github.com/paolo2kk/BubbleBobble/wiki/6.-References)
 
 ---
 
