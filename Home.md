@@ -18,10 +18,6 @@ _Game title photo_
 
 Pau González Cayuela - [GitHub Profile](https://github.com/paolo2kk)
 
-
-Bruno Rafael Gomez - [GitHub Profile](https://github.com/brunogo25)
-
-
 Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 **Repository:**
