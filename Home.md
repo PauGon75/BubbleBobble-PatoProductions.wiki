@@ -29,7 +29,7 @@ Ton Casals Gil - [GitHub Profile](https://github.com/Tontito05)
 
 **TEAM PHOTO**
 
-<img src="https://github.com/paolo2kk/BubbleBobble/assets/157851694/56cf79c3-b031-4008-a828-8e7a023afaed" width=50% height=50%>
+![IMG_3599](https://github.com/paolo2kk/BubbleBobble-PatoProductions/assets/157851694/28082307-9d16-4e63-acfe-42d95ee2edcb)
 
 ---
 
