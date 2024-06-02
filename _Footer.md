@@ -1,4 +1,4 @@
-WIKI MADE BY: Ton Casals Gil - Pau González cayuela - Bruno Gómez
+WIKI MADE BY: Ton Casals Gil - Pau González cayuela
 
 We do not own any of the contents of this wiki like images or audio. The original Bubble Bobble game and all of the images and audio are the property of TAITO and all of the content that we use can be used in nonprofitable projects.
 
